@@ -18,6 +18,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.colorResource
 import androidx.compose.ui.res.painterResource
@@ -47,12 +48,12 @@ fun Profile(navController: NavHostController) {
             modifier = Modifier
                 .fillMaxWidth()
                 .padding(vertical = 20.dp),
-            contentAlignment = Alignment.Center
+            contentAlignment = Alignment.Center,
         ) {
             Image(
                 painter = painterResource(id = R.drawable.logo),
                 contentDescription = "Logo",
-                modifier = Modifier.size(160.dp)
+                modifier = Modifier.size(160.dp, 40.dp)
             )
         }
 
@@ -82,7 +83,7 @@ fun Profile(navController: NavHostController) {
                 containerColor = colorResource(id = R.color.primary2)
             )
         ) {
-            Text(text = "Log out")
+            Text(text = "Log out", color = Color.Black)
         }
     }
 }
